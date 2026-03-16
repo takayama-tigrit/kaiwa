@@ -2,6 +2,6 @@
 # 更新: 2026-02-02
 # インストール: pip install -r requirements.txt
 
-whisperx==3.7.6
+whisperx==3.8.2
 anthropic==0.77.0
 PyYAML==6.0.3
