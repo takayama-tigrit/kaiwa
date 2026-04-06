@@ -13,7 +13,7 @@ authors = [
     {name = "Tigrit", email = "toranosuke.takayama@tigrit.jp"}
 ]
 dependencies = [
-    "whisperx==3.7.6",
+    "whisperx==3.8.5",
     "anthropic==0.77.0",
     "PyYAML==6.0.3",
 ]
